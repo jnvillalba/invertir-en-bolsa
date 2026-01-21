@@ -1,4 +1,4 @@
-import { route } from "./v1";
+import { route } from "./route";
 
 type TestCase = {
     venues: number[];

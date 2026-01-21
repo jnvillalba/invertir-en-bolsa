@@ -1,11 +1,11 @@
 {
-  "name": "challenge-ieb",
+  "name": "invertir-en-bolsa",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "test": "node --no-warnings --loader tsx v1.test.ts"
+    "test": "tsx route.test.ts"
   },
   "keywords": [],
   "author": "",
